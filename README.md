@@ -26,5 +26,3 @@ The game ends when the snake hits the screen boundaries or collides with its own
 - Keyboard Events
 - Time Module
 
-## Purpose
-The main goal of this project is to practice Python programming concepts and learn how to create a simple interactive game using graphics, functions, loops, and event handling.
