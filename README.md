@@ -9,20 +9,5 @@ Each time the snake eats food, it grows longer, making the game more challenging
 
 The game ends when the snake hits the screen boundaries or collides with its own body.
 
-## Features
-- Control the snake using arrow keys.
-- Eat food to increase the snake's length.
-- Random food positioning.
-- Game Over detection when the snake hits the wall or itself.
 
-## Concepts Used
-- Python Functions
-- While Loops
-- Conditional Statements (`if`)
-- Lists
-- For Loops
-- Random Module
-- Turtle Graphics
-- Keyboard Events
-- Time Module
 
